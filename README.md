@@ -108,4 +108,4 @@ The full gate runs Ruff, format, strict mypy, branch coverage, wheel/sdist build
 
 ## License
 
-MIT
+MITNC-1.0

@@ -8,14 +8,13 @@ version = "0.1.0"
 description = "Offline multi-frame camera sensor dust evidence and cleaning comparison CLI"
 readme = "README.md"
 requires-python = ">=3.11"
-license = "MIT"
+license = { file = "LICENSE" }
 authors = [{ name = "KanadeK" }]
 keywords = ["camera", "dust", "flat-field", "photography", "sensor"]
 classifiers = [
   "Development Status :: 3 - Alpha",
   "Environment :: Console",
   "Intended Audience :: End Users/Desktop",
-  "License :: OSI Approved :: MIT License",
   "Operating System :: OS Independent",
   "Programming Language :: Python :: 3",
   "Programming Language :: Python :: 3.11",
